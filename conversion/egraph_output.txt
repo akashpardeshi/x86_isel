@@ -1,0 +1,18 @@
+# Machine code for function main
+# Function Live Ins: 
+%stack.0 4 4
+
+bb.0:
+MOV32mi %stack.0 1 $noreg 0 0
+%2:gr64 = MOV64ri @.str
+ADJCALLSTACKDOWN64 0 0 0
+$rdi = COPY %2:gr64
+$al = MOV8ri 0
+CALL64pcrel32 @printf 
+ADJCALLSTACKUP64 0 0
+%3:gr32 = COPY $eax
+%4:gr32 = MOV32ri 0
+$eax = COPY %4:gr32
+RET64
+# End machine code for function main
+

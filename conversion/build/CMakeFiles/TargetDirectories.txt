@@ -1,0 +1,10 @@
+/home/dsun19/CS526/conversion/build/CMakeFiles/intrinsics_gen.dir
+/home/dsun19/CS526/conversion/build/CMakeFiles/vt_gen.dir
+/home/dsun19/CS526/conversion/build/CMakeFiles/omp_gen.dir
+/home/dsun19/CS526/conversion/build/CMakeFiles/acc_gen.dir
+/home/dsun19/CS526/conversion/build/CMakeFiles/ARMTargetParserTableGen.dir
+/home/dsun19/CS526/conversion/build/CMakeFiles/AArch64TargetParserTableGen.dir
+/home/dsun19/CS526/conversion/build/CMakeFiles/RISCVTargetParserTableGen.dir
+/home/dsun19/CS526/conversion/build/CMakeFiles/emit_mir.dir
+/home/dsun19/CS526/conversion/build/CMakeFiles/edit_cache.dir
+/home/dsun19/CS526/conversion/build/CMakeFiles/rebuild_cache.dir
